@@ -33,6 +33,14 @@ An interactive birthday website built with HTML, CSS and JavaScript.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/naina-varshney-278b7738b/)
 
+
+## 🌱 Currently Working On
+
+- Strengthening my DSA and problem-solving skills.
+- Practising Competitive Programming.
+- Exploring JavaScript and building web projects.
+- Learning through hands-on experimentation.
+
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
