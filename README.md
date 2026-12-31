@@ -11,6 +11,15 @@ Currently exploring:
 
 ✨I believe in learning consistently, building patiently, and improving one step at a time.
 
+TECH Stack
+
+- C++
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
