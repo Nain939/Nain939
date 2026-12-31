@@ -16,6 +16,18 @@ Currently exploring:
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,python,html,css,js,git,github,vscode)](https://skillicons.dev)
 
+## 🚀 Featured Projects
+
+### 🍊 Sabr ka Phal
+A little progress tracker that makes patience visible.
+
+[Live Demo](https://tranquil-gaufre-810ece.netlify.app/) | [Source Code](https://github.com/Nain939/sabr_ka_phal)
+
+### 🎂 Birthday Microsite
+An interactive birthday website built with HTML, CSS and JavaScript.
+
+[Source Code](https://github.com/Nain939/birthday-microsite)
+
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
