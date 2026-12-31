@@ -31,7 +31,7 @@ An interactive birthday website built with HTML, CSS and JavaScript.
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/naina-varshney-278b7738b/)
 
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
