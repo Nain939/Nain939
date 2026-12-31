@@ -26,7 +26,7 @@ A little progress tracker that makes patience visible.
 ### 🎂 Birthday Microsite
 An interactive birthday website built with HTML, CSS and JavaScript.
 
-[Source Code](https://github.com/Nain939/birthday-microsite)
+[Live Demo](PASTE_NETLIFY_LINK_HERE) | [Source Code](https://github.com/Nain939/birthday-microsite)
 
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
