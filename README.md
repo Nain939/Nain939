@@ -28,6 +28,11 @@ An interactive birthday website built with HTML, CSS and JavaScript.
 
 [Live Demo](PASTE_NETLIFY_LINK_HERE) | [Source Code](https://github.com/Nain939/birthday-microsite)
 
+
+## 🌐 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](YOUR_LINKEDIN_URL)
+
 <!--
 **Nain939/Nain939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
